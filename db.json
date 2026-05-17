@@ -1,0 +1,27 @@
+{
+  "store_info": [
+    {
+      "id": "1",
+      "name": "Coffee R Us",
+      "description": "The go to store for coffee lovers",
+      "phone_number": "555-5555"
+    }
+  ],
+  "coffee": [
+    {
+      "name": "Colombian Supremo",
+      "description": "Full-bodied coffee with bright acidity",
+      "origin": "Colombia",
+      "price": 26,
+      "id": "Zi-M73DseLg"
+    },
+    {
+      "name": "Ethiopian Coffee",
+      "description": "Smooth rich coffee",
+      "origin": "Ethiopia",
+      "price": 30,
+      "id": "dTJchJXTqrA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
